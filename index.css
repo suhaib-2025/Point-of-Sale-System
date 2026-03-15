@@ -1,0 +1,99 @@
+.Burger{
+height:580px;
+width:380px;
+background-image:url(./img/cpbur.jpg);
+background-repeat: no-repeat;
+background-position:left;
+background-attachment: scroll;
+background-size: cover;
+box-shadow:6px 6px 10px hsl(0, 0%, 38%);
+border-radius: 15px;
+}
+.taco{
+height:580px;
+width:380px;
+background-image:url(./img/anilsharma26-tacos-8076612_1280.jpg);
+background-repeat: no-repeat;
+background-position:left;
+background-attachment: scroll;
+background-size: cover;
+box-shadow:6px 6px 10px hsl(0, 0%, 38%);
+border-radius: 15px;
+}
+.Shakes{
+height:580px;
+width:380px;
+background-image:url(./img/digitaldday-beverage-4908765_1280.jpg);
+background-repeat: no-repeat;
+background-position:left;
+background-attachment: scroll;
+background-size: cover;
+box-shadow:6px 6px 10px hsl(0, 0%, 38%);
+border-radius: 15px;
+}
+.bucket{
+height:580px;
+width:380px;
+background-image:url(./img/2sif-chiken-bucket-7201681_1280.jpg);
+background-repeat: no-repeat;
+background-position:left;
+background-attachment: scroll;
+background-size: cover;
+box-shadow:6px 6px 10px hsl(0, 0%, 38%);
+border-radius: 15px;
+}
+.fries{
+height:580px;
+width:380px;
+background-image:url(./img/crafterchef-ai-generated-8527044_1280.jpg);
+background-repeat: no-repeat;
+background-position:left;
+background-attachment: scroll;
+background-size: cover;
+box-shadow:6px 6px 10px hsl(0, 0%, 38%);
+border-radius: 15px;
+}
+.Dessert{
+height:580px;
+width:380px;
+background-image:url(./img/cuppateaandabiscuit-desert-813924_1280.jpg);
+background-repeat: no-repeat;
+background-position:left;
+background-attachment: scroll;
+background-size: cover;
+box-shadow:6px 6px 10px hsl(0, 0%, 38%);
+border-radius: 15px;
+}
+.menu h2{
+ margin-top: 10px;;
+  margin:10px;
+}
+.menu p{
+    
+  margin:10px;
+}
+.menu {
+
+  min-height: 100px;;
+  display:flex;
+  padding: 10px;
+  justify-content: space-between;
+  gap:10px;
+  flex-wrap: wrap;
+}
+/* .menu2 h2{
+ margin-top: 10px;;
+  margin:10px;
+}
+.menu2 p{
+    
+  margin:10px;
+}
+.menu2 {
+  min-height: 100px;;
+  display:flex;
+  padding: 10px;
+  justify-content: space-between;
+  gap:10px;
+  flex-wrap: wrap;
+} */

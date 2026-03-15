@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./src/output.css">
+    <title>Bill</title>
+    
+</head>
+<body>
+     
+    <main>
+    <div class="bg-[#eee] w-full h-screen flex justify-center items-center py-5">
+        <div class="w-1/2 bg-white p-5 border border-gray-200 shadow-sm">
+            <h3 class="text-center font-medium text-lg mt-5">The Total Billing Amount is</h3>
+            <h2 class="text-center text-xl font-bold py-2 total_bill"><i class="fa fa-indian-rupee"></i></h2>
+            <div class="text-center pt-10">
+                <label for="">Pay In:</label>
+                <select name="" id="" class="border px-5 py-2 ml-5 payment_mode">
+                    <option selected disabled>-- Choose --</option>
+                    <option value="cash">Cash</option>
+                    <option value="upi">UPI</option>
+                    <option value="cc">Credit Card</option>
+                    <option value="dc">Debit Card</option>
+                </select>
+            </div>
+            <div class="mt-10 w-[150px] mx-auto payment_mode_msg">
+               
+            </div>
+             <div class="text-center pt-10">
+                <button class="px-5 py-2 bg-gray-200 cursor-pointer hover:scale-105 duration-300 rounded-sm">Cancel</button>
+               <a href="#" class="thank_you px-5 py-2 ml-2 bg-green-600 text-white cursor-pointer hover:scale-105 duration-300 rounded-sm">Pay Now</a>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    console.log(params.get('total_bill'));
+    const total_bill = params.get('total_bill');
+    document.querySelector('.total_bill').innerHTML+= total_bill;
+    const thank_you = document.querySelector('.thank_you');
+
+    let url = thank_you.setAttribute('href',`thank-you.html?payment=${total_bill}`);
+    thank_you.addEventListener('click',()=>{
+        localStorage.removeItem('cart_list')
+    })
+
+    let payment_mode_msg =  document.querySelector('.payment_mode_msg');
+    let payment_mode =  document.querySelector('.payment_mode');
+
+    payment_mode.addEventListener('change',()=>{
+         switch(payment_mode.value) {
+        case 'cash':
+            payment_mode_msg.innerHTML= '<p class="text-red-500 font-medium text-center italic text-lg">Recieve the cash</p>';
+            break;
+        case 'upi':
+            payment_mode_msg.innerHTML= `<img src="/images/Dummy-QR.png" class="w-full" alt="">`;
+            break;
+        case 'cc':case 'dc':
+            payment_mode_msg.innerHTML= `<p class="text-red-500 font-medium text-center italic text-lg">Swipe the card</p>`;
+            break;
+    }
+
+    })
+
+   
+</script></main>
+</html>
